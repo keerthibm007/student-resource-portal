@@ -1,4 +1,4 @@
-# MSRUAS Notes Portal
+# MSRUAS Academic Resource Portal – Express & EJS
 
 A student-focused web portal for **M.S. Ramaiah University of Applied Sciences (MSRUAS)** that organises study material by branch, semester, and subject. Built with **Node.js, Express, and EJS**, it links students to curated Google Drive note folders, lets them upload their own notes, points them to free online courses for each discipline, and includes a simple to-do list.
 
